@@ -1,2 +1,10 @@
 # Formacao-SQL-Database-Specialist
 A Formação SQL Database Specialist da DIO (Digital Innovation One) é um programa completo focado em levar o aluno do zero ao nível avançado em bancos de dados relacionais, com forte ênfase prática na linguagem SQL e no gerenciamento de dados utilizando o MySQL.
+
+
+## Módulos
+
+| Módulo | Projetos |
+|---|---|
+| [Fundamentos de Banco de Dados](Fundamentos-de-Banco-de-Dados) | Modelagem conceitual (DER): E-commerce e Oficina |
+| [Explorando a Linguagem de Consulta a Banco de Dados SQL](Explorando-a-Linguagem-de-Consulta-a-Banco-de-Dados-SQL) | [Projeto lógico de E-commerce](Explorando-a-Linguagem-de-Consulta-a-Banco-de-Dados-SQL/Ecommerce): esquema, dados de teste e queries |
