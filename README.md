@@ -7,4 +7,4 @@ A Formação SQL Database Specialist da DIO (Digital Innovation One) é um progr
 | Módulo | Projetos |
 |---|---|
 | [Fundamentos de Banco de Dados](Fundamentos-de-Banco-de-Dados) | Modelagem conceitual (DER): E-commerce e Oficina |
-| [Explorando a Linguagem de Consulta a Banco de Dados SQL](Explorando-a-Linguagem-de-Consulta-a-Banco-de-Dados-SQL) | [Projeto lógico de E-commerce](Explorando-a-Linguagem-de-Consulta-a-Banco-de-Dados-SQL/Ecommerce): esquema, dados de teste e queries |
+| [Explorando a Linguagem de Consulta a Banco de Dados SQL](Explorando-a-Linguagem-de-Consulta-a-Banco-de-Dados-SQL) | [Projeto lógico de E-commerce](Explorando-a-Linguagem-de-Consulta-a-Banco-de-Dados-SQL/Ecommerce) e [Projeto lógico de Oficina](Explorando-a-Linguagem-de-Consulta-a-Banco-de-Dados-SQL/Oficina): esquema, dados de teste e queries |
