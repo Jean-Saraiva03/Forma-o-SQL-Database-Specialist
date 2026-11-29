@@ -1,7 +1,7 @@
 /* =====================================================================
    COMPANY — 02. ÍNDICES E QUERIES
    ---------------------------------------------------------------------
-   SGBD: MySQL 8 (testado também no MariaDB 10.11)
+   SGBD: MySQL 8 (testado no MySQL 8.0.46 e no MariaDB 10.11)
    Rode depois do 01_company_schema_dados.sql.
 
    Critérios usados para decidir cada índice (pedidos no desafio):

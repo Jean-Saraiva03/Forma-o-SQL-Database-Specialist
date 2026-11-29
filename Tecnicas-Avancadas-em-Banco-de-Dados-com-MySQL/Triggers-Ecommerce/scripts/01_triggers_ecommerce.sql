@@ -1,7 +1,7 @@
 /* =====================================================================
    E-COMMERCE — TRIGGERS
    ---------------------------------------------------------------------
-   SGBD: MySQL 8 (testado também no MariaDB 10.11)
+   SGBD: MySQL 8 (testado no MySQL 8.0.46 e no MariaDB 10.11)
 
    Usa o banco "ecommerce" da Parte 2 (procedures). Se ele não existir,
    é criado aqui. As tabelas usam IF NOT EXISTS e os dados só entram se

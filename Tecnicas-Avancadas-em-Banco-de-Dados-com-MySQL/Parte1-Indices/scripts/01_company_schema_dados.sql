@@ -1,7 +1,7 @@
 /* =====================================================================
    COMPANY — 01. ESQUEMA E DADOS
    ---------------------------------------------------------------------
-   SGBD: MySQL 8 (testado também no MariaDB 10.11)
+   SGBD: MySQL 8 (testado no MySQL 8.0.46 e no MariaDB 10.11)
 
    Cenário clássico "company" (Elmasri & Navathe), o mesmo usado nas
    aulas: empregados, departamentos, locais dos departamentos, projetos,

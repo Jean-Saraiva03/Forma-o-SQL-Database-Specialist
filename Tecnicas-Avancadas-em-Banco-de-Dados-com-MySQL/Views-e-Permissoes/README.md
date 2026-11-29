@@ -2,7 +2,7 @@
 
 Desafio: criar views para cinco perguntas sobre o banco **company** e definir quem pode ver cada uma, criando um usuário **gerente** e um usuário **employee** com permissões diferentes.
 
-**Tecnologia:** MySQL 8 (scripts testados também no MariaDB 10.11)
+**Tecnologia:** MySQL 8 (scripts testados no MySQL 8.0.46 e no MariaDB 10.11)
 
 ---
 

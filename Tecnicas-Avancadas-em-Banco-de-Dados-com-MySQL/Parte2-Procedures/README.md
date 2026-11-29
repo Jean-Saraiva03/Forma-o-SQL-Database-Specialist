@@ -2,7 +2,7 @@
 
 Desafio: criar uma procedure que **consulta, insere, atualiza e remove** dados, escolhendo a ação a partir de uma **variável de controle** e usando estruturas condicionais. Uma procedure foi feita para o cenário de **universidade** e outra para o de **e-commerce**.
 
-**Tecnologia:** MySQL 8 (scripts testados também no MariaDB 10.11)
+**Tecnologia:** MySQL 8 (scripts testados no MySQL 8.0.46 e no MariaDB 10.11)
 
 ---
 

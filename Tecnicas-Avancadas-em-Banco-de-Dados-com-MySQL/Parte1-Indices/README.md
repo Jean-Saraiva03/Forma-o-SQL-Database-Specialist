@@ -2,7 +2,7 @@
 
 Desafio: responder três perguntas sobre o banco **company** e criar **só os índices que essas consultas realmente usam**, justificando o tipo e o motivo de cada um.
 
-**Tecnologia:** MySQL 8 (scripts testados também no MariaDB 10.11)
+**Tecnologia:** MySQL 8 (scripts testados no MySQL 8.0.46 e no MariaDB 10.11)
 
 ---
 
@@ -110,12 +110,12 @@ Cada índice extra deixa `INSERT`, `UPDATE` e `DELETE` mais lentos e ocupa espa�
 
 ## 🔍 Conferindo com `EXPLAIN`
 
-Resultado no MariaDB 10.11, depois de criar os índices:
+Resultado no MySQL 8.0.46, depois de criar os índices:
 
 | Consulta | `key` usada | `Extra` |
 |---|---|---|
 | Contagem por departamento (P1) | `idx_employee_dept_nome` | `Using index` |
-| Departamentos de uma cidade (P2) | `idx_dept_locations_cidade` | `Using where; Using index` |
+| Departamentos de uma cidade (P2) | `idx_dept_locations_cidade` | `Using index` |
 | Empregados por departamento (P3) | `idx_employee_dept_nome` | acesso `ref` por `Dno`: só as linhas do departamento são lidas |
 
 > Com poucas linhas, o otimizador às vezes prefere ler a tabela inteira mesmo havendo índice, porque fica mais barato. O ganho de um índice aparece de verdade quando a tabela cresce.

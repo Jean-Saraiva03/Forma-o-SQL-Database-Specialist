@@ -1,7 +1,7 @@
 /* =====================================================================
    COMPANY — 02. USUÁRIOS E PERMISSÕES NAS VIEWS
    ---------------------------------------------------------------------
-   SGBD: MySQL 8 (testado também no MariaDB 10.11)
+   SGBD: MySQL 8 (testado no MySQL 8.0.46 e no MariaDB 10.11)
    Rode como root (ou outro usuário com CREATE USER e GRANT OPTION),
    depois do 01_views.sql.
 

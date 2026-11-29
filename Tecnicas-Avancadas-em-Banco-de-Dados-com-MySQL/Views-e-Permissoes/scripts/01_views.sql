@@ -1,7 +1,7 @@
 /* =====================================================================
    COMPANY — 01. VIEWS
    ---------------------------------------------------------------------
-   SGBD: MySQL 8 (testado também no MariaDB 10.11)
+   SGBD: MySQL 8 (testado no MySQL 8.0.46 e no MariaDB 10.11)
    Pré-requisito: banco company criado pelo script
    ../../Parte1-Indices/scripts/01_company_schema_dados.sql
 

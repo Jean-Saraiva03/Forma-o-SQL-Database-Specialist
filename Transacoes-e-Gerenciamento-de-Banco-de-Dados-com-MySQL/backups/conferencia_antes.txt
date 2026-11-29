@@ -1,0 +1,30 @@
++-----------+--------------+------------------------------------+
+| TIPO      | BANCO        | NOME                               |
++-----------+--------------+------------------------------------+
+| VIEW      | company      | vw_departamentos_gerentes          |
+| VIEW      | company      | vw_empregados_dependentes_gerentes |
+| VIEW      | company      | vw_empregados_por_depto_local      |
+| VIEW      | company      | vw_empregados_projetos             |
+| VIEW      | company      | vw_projetos_departamentos_gerentes |
+| VIEW      | company      | vw_projetos_mais_empregados        |
+| EVENT     | ecommerce    | evt_expurgo_clientes_excluidos     |
+| PROCEDURE | ecommerce    | sp_produto                         |
+| PROCEDURE | ecommerce    | sp_registrar_pedido                |
+| TRIGGER   | ecommerce    | trg_cliente_before_delete          |
+| TRIGGER   | ecommerce    | trg_colaborador_before_insert      |
+| TRIGGER   | ecommerce    | trg_colaborador_before_update      |
+| PROCEDURE | universidade | sp_aluno                           |
++-----------+--------------+------------------------------------+
++-------------------+--------+
+| TABELA            | LINHAS |
++-------------------+--------+
+| CLIENTE           |      2 |
+| CLIENTE_EXCLUIDO  |      2 |
+| COLABORADOR       |      4 |
+| HISTORICO_SALARIO |      3 |
+| PRODUTO           |      8 |
+| ESTOQUE           |     12 |
+| CUPOM             |      3 |
+| PEDIDO            |      5 |
+| ITEM_PEDIDO       |      5 |
++-------------------+--------+

@@ -1,7 +1,7 @@
 /* =====================================================================
    E-COMMERCE — PROCEDURE DE MANIPULAÇÃO DE DADOS
    ---------------------------------------------------------------------
-   SGBD: MySQL 8 (testado também no MariaDB 10.11)
+   SGBD: MySQL 8 (testado no MySQL 8.0.46 e no MariaDB 10.11)
 
    O projeto de e-commerce deste repositório foi feito em SQL Server.
    Aqui, as tabelas PRODUTO e ESTOQUE foram trazidas para MySQL, com os

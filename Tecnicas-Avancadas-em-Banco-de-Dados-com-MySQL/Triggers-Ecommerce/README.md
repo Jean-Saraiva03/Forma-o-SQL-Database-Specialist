@@ -2,7 +2,7 @@
 
 Desafio: criar triggers no banco do e-commerce para **guardar os dados de clientes que excluem a conta** (`BEFORE DELETE`) e para **controlar a atualização do salário base dos colaboradores** (`BEFORE UPDATE`), incluindo a entrada de novos colaboradores.
 
-**Tecnologia:** MySQL 8 (script testado também no MariaDB 10.11)
+**Tecnologia:** MySQL 8 (script testado no MySQL 8.0.46 e no MariaDB 10.11)
 
 ---
 

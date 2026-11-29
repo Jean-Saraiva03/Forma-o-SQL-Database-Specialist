@@ -16,7 +16,7 @@ Desafios do módulo:
 | [Parte 1: Views e permissões](Views-e-Permissoes) | Views para 5 perguntas do cenário **company** e acesso por perfil (gerente × employee) | 6 views, usuários e `GRANT`s, com o teste de acesso |
 | [Parte 2: Triggers](Triggers-Ecommerce) | Gatilhos no **e-commerce** | `BEFORE DELETE` (guarda clientes excluídos) e `BEFORE UPDATE` (controle e histórico do salário base), mais um `BEFORE INSERT` para novos colaboradores |
 
-**Tecnologia:** MySQL 8. Todos os scripts foram executados e testados no MariaDB 10.11, que é compatível.
+**Tecnologia:** MySQL 8. Todos os scripts foram executados e testados no MySQL 8.0.46 e no MariaDB 10.11.
 
 ### Ordem de execução
 
